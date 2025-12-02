@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yum-me-Meal Planner</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="icon" href="./logo1.jpg" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <header>
+      <div class="header">
+        <div class="logo">
+          <img src="logo1.jpg" alt="Yum Me Recipes Logo" />
+        </div>
+        <div class="menu">
+          <a href="./index.html">Home</a>
+          <a href="./about.html">About</a>
+          <a href="./contact.html">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <div>
+      <form class="form">
+        <div class="one">
+          <label>Enter Height (in cm)</label>
+          <label>Enter Weight (in kg)</label>
+          <label>Enter Age</label>
+        </div>
+
+        <div class="one">
+          <input type="number" placeholder="Enter Height" id="height" />
+          <input type="number" placeholder="Enter Weight" id="weight" />
+          <input type="number" placeholder="Enter Age" id="age" />
+        </div>
+
+        <div class="two">
+          <label>Choose Gender</label>
+          <label>Choose Activity Level</label>
+        </div>
+
+        <div class="two">
+          <select id="gender">
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+          </select>
+
+          <select id="activity">
+            <option value="light">Light</option>
+            <option value="moderate">Moderate</option>
+            <option value="active">Heavy</option>
+          </select>
+        </div>
+
+        <center>
+          <button class="btn" id="submitBtn">Generate Meals</button>
+        </center>
+      </form>
+    </div>
+
+    <div id="loader" style="display: none; text-align: center">
+      <h2>Loading...</h2>
+    </div>
+
+    <div id="details"></div>
+
+    <div
+      id="cards-container"
+      style="display: flex; flex-wrap: wrap; justify-content: center"
+    ></div>
+
+    <section id="recipe-section"></section>
+    <section id="ingredients"></section>
+    <section id="steps"></section>
+    <section id="equipment"></section>
+
+    <footer>
+      <p>Copyright © 2023 All Rights Reserved.</p>
+
+      <div class="rig">
+             <i class="icon fa-brands fa-facebook"></i>
+             <i class="icon fa-brands fa-twitter"></i>
+             <i class="icon fa-brands fa-instagram"></i>
+             <i class="icon fa-brands fa-youtube"></i>
+
+      </div>
+    </footer>
+
+    <script src="./index.js"></script>
+  </body>
+</html>
